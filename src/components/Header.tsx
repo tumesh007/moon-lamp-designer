@@ -1,5 +1,5 @@
 import React from 'react';
-import { Moon, FolderOpen, Printer, FileText, RotateCcw, Sparkles } from 'lucide-react';
+import { Moon, FolderOpen, Printer, FileText, Home, RotateCcw, Sparkles } from 'lucide-react';
 
 interface HeaderProps {
   projectName: string;
@@ -49,6 +49,15 @@ export const Header: React.FC<HeaderProps> = ({
 
       {/* Action Buttons */}
       <div className="flex items-center gap-2">
+        <a
+          href="https://tumesh007.github.io/"
+          aria-label="Home"
+          className="px-3 py-1.5 bg-space-900 hover:bg-space-850 border border-space-700/80 rounded-xl text-xs font-mono text-slate-300 hover:text-white transition-all flex items-center gap-1.5"
+        >
+          <Home className="w-3.5 h-3.5 text-sky-400" />
+          <span className="hidden sm:inline">Home</span>
+        </a>
+
         <button
           onClick={onOpenSaveLoad}
           className="px-3 py-1.5 bg-space-900 hover:bg-space-850 border border-space-700/80 rounded-xl text-xs font-mono text-slate-300 hover:text-white transition-all flex items-center gap-1.5"
